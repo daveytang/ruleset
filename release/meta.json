@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09T14:46:35Z",
+  "updated_at": "2026-12-10T16:48:24Z",
   "source": "https://github.com/Loyalsoldier/v2ray-rules-dat",
   "files": [
     {"name":"geoip.dat","bytes":16752043,"sha256":"00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0"},
-    {"name":"geosite.dat","bytes":11707151,"sha256":"7f441a0edfc9cf126049973176781ca34ca545658dc7b937d6663bbb155e11e9"},
+    {"name":"geosite.dat","bytes":11716411,"sha256":"45dd317a68e7195705f2321afa1837aafcd97ce90bad0eab12474927f18e3985"},
     {"name":"direct-list.txt","bytes":1377428,"sha256":"30cb72860e570d8f4bb10bcd8a83ef49583cc9acbe569c1683633fcf9b0cc027"},
-    {"name":"proxy-list.txt","bytes":414458,"sha256":"0c12d5c0db794215fbafc2e9e8f959ebf3bf272a047863064dbdb34e940ac3bd"},
-    {"name":"reject-list.txt","bytes":4438817,"sha256":"dd5a285b197cd87a9b8cec40b42b582ca9e3d0908a4001e0942756e53ce13163"},
+    {"name":"proxy-list.txt","bytes":414389,"sha256":"c07bf6264159a3dc3e5e00f457791177dccb8d354e8c7fc22d3a9c9c4a6e0cee"},
+    {"name":"reject-list.txt","bytes":4446323,"sha256":"a3abae68ce22847e7d67fdb2d6220a14d90933cdddabb93a55e4816f28f21be8"},
     {"name":"apple-cn.txt","bytes":4920,"sha256":"9fbb3bc9b6c9d81c4b1887ce4c81f816a676618592c3dbd2a8c742e14fbba32b"},
     {"name":"google-cn.txt","bytes":3023,"sha256":"35f95e0c5172cf4afac90aa542a2809ca8c84706173ef363b8ad870d27e9fa06"},
     {"name":"gfw.txt","bytes":60335,"sha256":"9ecf59b7bebada66f0d03e08a16e4705a9c99856cdb3bb546a3b3016063c9d3e"},
