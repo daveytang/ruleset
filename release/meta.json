@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17T08:23:21Z",
+  "updated_at": "2026-12-18T08:10:49Z",
   "source": "https://github.com/Loyalsoldier/v2ray-rules-dat",
   "files": [
-    {"name":"geoip.dat","bytes":16644992,"sha256":"51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013"},
-    {"name":"geosite.dat","bytes":11820985,"sha256":"af10196111a0de56d070f39cc5eab6f8ae724f827ef4da226d74d4115cb930cc"},
-    {"name":"direct-list.txt","bytes":1375330,"sha256":"d852e3a781190c5408ed1a987f7b97ebefd56571a60877362a0c99a660672445"},
-    {"name":"proxy-list.txt","bytes":414767,"sha256":"d3c41bbfedb07867c96dae8a6839ef19035eed66c2b3c701e742b898ed1b5017"},
-    {"name":"reject-list.txt","bytes":4532506,"sha256":"5620171bd848bd52e0eb33fcacce41490e6fbc224fcb2d87cf4d374bbca6781c"},
+    {"name":"geoip.dat","bytes":16694876,"sha256":"ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef"},
+    {"name":"geosite.dat","bytes":11830344,"sha256":"3074cfdfdfd12cde82245f4de14cc1ffc12cdec8e677e056a7f3aa33c12daabe"},
+    {"name":"direct-list.txt","bytes":1362627,"sha256":"02cf0322b3112e6c5e1cfd57559e70364dd19abc9d80a5e74b88b9cdb924ae15"},
+    {"name":"proxy-list.txt","bytes":397471,"sha256":"d1c034e7d4f57fdcc5810d93bf263f27eff316aeb248fdd1d392088b5a910e6a"},
+    {"name":"reject-list.txt","bytes":4540170,"sha256":"cf6785a5a7975c396015e1dd858c9710407c0b7934f9a76bd2ac22406e990896"},
     {"name":"apple-cn.txt","bytes":4920,"sha256":"9fbb3bc9b6c9d81c4b1887ce4c81f816a676618592c3dbd2a8c742e14fbba32b"},
     {"name":"google-cn.txt","bytes":3023,"sha256":"35f95e0c5172cf4afac90aa542a2809ca8c84706173ef363b8ad870d27e9fa06"},
-    {"name":"gfw.txt","bytes":60357,"sha256":"426f4a68abe80acea3c693d84ef9c5ba4142cf72cc25c3dac3d3523f23dda0ed"},
+    {"name":"gfw.txt","bytes":60370,"sha256":"23cbad213bce95b1f21c5653489330204d21d1b75dbeebce0315bdb64d09baf1"},
     {"name":"win-update.txt","bytes":16903,"sha256":"f9e53c0dbd816ac5c20606f9cff5052c3de8818f34a264c1820ae305fd947896"}
   ]
 }
